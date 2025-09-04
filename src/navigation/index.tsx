@@ -19,7 +19,7 @@ const HomeTabs = createBottomTabNavigator({
     Home: {
       screen: Home,
       options: {
-        title: 'Feed',
+        title: 'Accueil',
         tabBarIcon: ({ color, size }) => (
           <Image
             source={newspaper}
@@ -34,6 +34,7 @@ const HomeTabs = createBottomTabNavigator({
     },
     Updates: {
       screen: Updates,
+      title: 'Notifications',
       options: {
         tabBarIcon: ({ color, size }) => (
           <Image
